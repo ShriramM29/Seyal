@@ -1,15 +1,64 @@
-gradle-wrapper.jar
-/.gradle
-/captures/
-/gradlew
-/gradlew.bat
-/local.properties
-GeneratedPluginRegistrant.java
+# ──────────────────────────────────────────
+# Flutter / Dart
+# ──────────────────────────────────────────
 build/
-.cxx/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+.metadata
 
-# Remember to never publicly share your keystore.
-# See https://flutter.dev/to/reference-keystore
+# Generated files (Isar, json_serializable, etc.)
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# ──────────────────────────────────────────
+# Android
+# ──────────────────────────────────────────
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/captures/
+
+# Signing — never commit these
 key.properties
 **/*.keystore
 **/*.jks
+
+# NDK / ABI
+.cxx/
+android/app/.cxx/
+
+# Gradle wrapper binaries
+gradle-wrapper.jar
+gradlew
+gradlew.bat
+GeneratedPluginRegistrant.java
+
+# ──────────────────────────────────────────
+# Isar Database
+# ──────────────────────────────────────────
+*.isar
+isar_core_binaries/
+
+# ──────────────────────────────────────────
+# IDE & OS
+# ──────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ──────────────────────────────────────────
+# Secrets & Environment
+# ──────────────────────────────────────────
+.env
+.env.*
+**/secrets/
+google-services.json
+GoogleService-Info.plist

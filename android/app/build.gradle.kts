@@ -32,6 +32,13 @@ android {
             signingConfig = signingConfigs.getByName("debug")
             isMinifyEnabled = true
             isShrinkResources = true
+            // Enable PNG crunching to reduce image asset sizes
+            isCrunchPngs = true
+            // Use the optimized version of ProGuard rules for better shrinking
+            proguardFiles(
+                getDefaultProguardFile("proguard-android.txt"),
+                "proguard-rules.pro"
+            )
         }
     }
 }
