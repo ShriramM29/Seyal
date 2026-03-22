@@ -6,7 +6,24 @@
 
 <p align="center">
   <strong>A premium, ultra-smooth daily task manager built with Flutter and Isar.</strong>
+  <br>
+  <em>Organize your day with beauty and precision.</em>
 </p>
+
+---
+
+## 📲 Download & Install
+**The latest optimized Android build is available now!**
+
+👉 **[Download Latest APK Release](https://github.com/YOUR_USERNAME/seyal/releases)**
+
+### Installation Instructions:
+1.  Download the `app-release.apk`.
+2.  Open the file on your Android device.
+3.  Choose **"Install"** (you may need to allow "Install from Unknown Sources").
+4.  Launch **Seyal** and start tracking!
+
+---
 
 ## ✨ Features
 * **Three Handcrafted Themes**: Crisp Paper (Light), deep midnight Dark, and pure-back Night (AMOLED) modes.
@@ -16,22 +33,15 @@
 * **Native Device Notifications**: Fully synced background repeating and localized time alarms to remind you of your tasks.
 * **Local First**: Powered by `Isar` NoSQL database meaning full 120 FPS performance, no internet required, completely private.
 
-## 🚀 Optimization
-This application is configured for **aggressive R8 minification & tree-shaking**. Unused Dart logic, SDK bloat, and dummy library files are strictly purged during release meaning Seyal targets an exceptionally low memory and storage footprint native to the device runtime.
+## 🚀 Optimization & Performance
+Seyal is engineered for efficiency. Using **aggressive R8 minification**, it purges unused SDK bloat, resulting in a tiny app footprint and high-speed execution even on older devices.
 
-### Build Instructions
-To build the highly optimized APK release version (for Android):
+## 🛠️ Developer Setup
+To build the highly optimized APK release version from source:
 ```bash
 flutter clean
 flutter build apk --release
 ```
-
-## 🛠️ Architecture
-Built using:
-* **Flutter** (SDK >=3.3.0)
-* **Riverpod** (State Management)
-* **Isar** (Local DB)
-* **Flutter Local Notifications** (Native Background Alarms)
 
 ---
 *Created carefully as a beautiful productivity hub.*
