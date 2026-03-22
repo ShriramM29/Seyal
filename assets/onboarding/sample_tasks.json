@@ -1,0 +1,49 @@
+{
+  "labels": [
+    { "name": "Health", "opacityTier": 5, "usageCount": 2 },
+    { "name": "Work", "opacityTier": 4, "usageCount": 2 },
+    { "name": "Personal", "opacityTier": 3, "usageCount": 1 }
+  ],
+  "tasks": [
+    {
+      "taskName": "Morning run",
+      "labelName": "Health",
+      "priority": 1,
+      "repeat": 1,
+      "reminderTime": "07:00",
+      "currentStreak": 5
+    },
+    {
+      "taskName": "Review pull requests",
+      "labelName": "Work",
+      "priority": 2,
+      "repeat": 2,
+      "reminderTime": "09:30",
+      "currentStreak": 3
+    },
+    {
+      "taskName": "Read 20 pages",
+      "labelName": "Personal",
+      "priority": 0,
+      "repeat": 1,
+      "reminderTime": "21:00",
+      "currentStreak": 12
+    },
+    {
+      "taskName": "Team standup",
+      "labelName": "Work",
+      "priority": 2,
+      "repeat": 2,
+      "reminderTime": "10:00",
+      "currentStreak": 7
+    },
+    {
+      "taskName": "Drink 2L of water",
+      "labelName": "Health",
+      "priority": 0,
+      "repeat": 1,
+      "reminderTime": null,
+      "currentStreak": 1
+    }
+  ]
+}
